@@ -121,7 +121,7 @@ public class App {
         if (modified) {
             System.out.println(modifyTarget + "번 명언이 수정되었습니다.");
         } else {
-            System.out.println("해당 번호의 명언이 존재하지 않습니다.");
+            System.out.println("해당 번호의 명언이 존재하지 않습니다롱.");
         }
     }
 
